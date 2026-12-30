@@ -64,20 +64,28 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
 > - **Ending Twist:** After Malia and Daiki finally escape, the **fifth cupcake is found in Daiki's backpack**—leaving the player with immediate dread for the boy (and paying off any subtle earlier clues, like an empty/missing slot in the cupcake box).
 > - **Show, Don't Tell:** Malia worked with and genuinely liked all four before the outbreak. Their personalities, histories, and the tragedy of the outbreak should surface organically through facility details, memorabilia, and resident behavior.
 
-### Four Resident Archetypes (Assignment to Specific Enemies TBD)
-1. **The Alzheimer's Resident** — living with Alzheimer's before the outbreak.
-2. **The Old-School Traditionalist** — stereotypically in love with their own era, hates modern day, terrible with technology.
-3. **The Warm Heart** — cheery, kind, everything you want out of a beloved senior citizen.
-4. **The Fighter** — dealing with physical issues and fighting cancer.
+> **Pre-Outbreak Prologue (Meet Everyone Alive):**
+> - The game should open with playable scenes where the player, as **Malia**, interacts with **all four residents** (and Daiki) *before* they turn—building genuine warmth and familiarity so the horror feels deeply personal once the cupcakes take effect.
+> - Use these quiet opening beats to plant subtle, show-don't-tell details (memorabilia, habits, Malia's sweet tooth/passing on a cupcake, and Daiki's early rapport with her).
 
-### The Wanderer (Retired Mailman)
-- *Status:* Concept locked in `GAME_DESIGN.md`; archetype pairing, backstory & personality TBD.
+### The Wanderer (Retired Mailman) — *The Warm Heart*
+- **Archetype:** Cheery, warm, everything you want out of a beloved senior citizen.
+- **Pre-Outbreak:** Everyone's favorite regular; Malia genuinely loved talking with him.
+- **Infected Role:** Patrols main hallways on a loop; hyper-reactive to squeaking wheels and dropped keys.
+- *Status:* Name, personal details & prologue scene TBD.
 
-### The Listener (Former Pianist)
-- *Status:* Concept locked in `GAME_DESIGN.md`; archetype pairing, backstory & personality TBD.
+### The Listener (Former Pianist) — *The Old-School Traditionalist*
+- **Archetype:** Stereotypically in love with their own era, hates modern day, terrible with technology.
+- **Infected Role:** Nearly blind; tracks echoes of doors, radios, and fast wheel turns (modern tech/buzzing timers/radios irritate and draw them).
+- *Status:* Name, personal details & prologue scene TBD.
 
-### The Heavy (Former Night Orderly)
-- *Status:* Concept locked in `GAME_DESIGN.md`; note to reconcile "Former Night Orderly" vs. "4 residents with no family" when pairing archetypes.
+### The Heavy (Resident) — *The Fighter*
+- **Archetype:** Resident (not a night orderly) dealing with physical issues and **fighting cancer**.
+- **Visual & Audio Hook:** Associated with **medical equipment** (e.g., IV stand, brace/heavy gear) that makes their slow, relentless silhouette unmistakable and eerie.
+- **Infected Role:** Slow but imposing/armored; forces open lightly barricaded doors; holds master keycard (or key access—to reconcile in level design).
+- *Status:* Name, personal details & prologue scene TBD.
 
-### The Lurker (Memory Care Resident)
-- *Status:* Concept locked in `GAME_DESIGN.md`; archetype pairing, backstory & personality TBD.
+### The Lurker (Memory Care Resident) — *The Alzheimer's Resident*
+- **Archetype:** Living with **Alzheimer's** before the outbreak.
+- **Infected Role:** Sits motionless in dining chairs or beds until approached too closely.
+- *Status:* Name, personal details & prologue scene TBD.

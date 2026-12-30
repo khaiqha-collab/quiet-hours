@@ -35,7 +35,7 @@ An isolated, mid-sized assisted living facility is locked down after an infectio
 | --- | --- | --- | --- |
 | **The Wanderer** | Retired Mailman | Patrols main hallways on a loop; hyper-reactive to squeaking wheels and dropped keys. | Slow manual pushing on carpet; use supply carts, desks, or doorways to break line of sight. |
 | **The Listener** | Former Pianist | Nearly blind; tracks echoes of doors, radios, and fast wheel turns. | Lure away using kitchen timers, music boxes, or the rec room piano. |
-| **The Heavy** | Former Night Orderly | Slow but armored; forces open lightly barricaded doors; holds master keycard. | Distract into a corner or trap inside a locked wing. |
+| **The Heavy** | Resident (Fighting Cancer, Medical Gear) | Slow but armored/imposing; forces open lightly barricaded doors; holds master keycard. | Distract into a corner or trap inside a locked wing. |
 | **The Lurker** | Memory Care Resident | Sits motionless in dining chairs or beds until approached too closely. | Scan rooms carefully from doorways before rolling in. |
 
 ## Planned Facility Layout (Interconnected Hub)
