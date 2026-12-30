@@ -68,11 +68,26 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
 > - The game should open with playable scenes where the player, as **Malia**, interacts with **all four residents** (and Daiki) *before* they turn—building genuine warmth and familiarity so the horror feels deeply personal once the cupcakes take effect.
 > - Use these quiet opening beats to plant subtle, show-don't-tell details (memorabilia, habits, Malia's sweet tooth/passing on a cupcake, and Daiki's early rapport with her).
 
-### The Wanderer (Retired Mailman) — *The Warm Heart*
-- **Archetype:** Cheery, warm, everything you want out of a beloved senior citizen.
-- **Pre-Outbreak:** Everyone's favorite regular; Malia genuinely loved talking with him.
-- **Infected Role:** Patrols main hallways on a loop; hyper-reactive to squeaking wheels and dropped keys.
-- *Status:* Name, personal details & prologue scene TBD.
+> **Distinct Silhouette & Movement Rule (All Four Infected):**
+> - Every infected resident's **posture, gait, and movements must be distinct**, so even as a dark silhouette the player immediately recognizes *who they were* before the outbreak.
+
+### Walt Briggs — The Wanderer (Retired Mailman) — *The Warm Heart*
+- **Archetype:** Cheery, warm, old-fashioned in a loving way—everything you want out of a beloved senior citizen.
+- **Background & Family:**
+  - Retired mailman from a simple, grounded Texas background.
+  - **Two wives (both passed):** First wife was awful; second wife was great.
+  - **Three great kids:**
+    - **Eldest daughter** — married with kids (couldn't visit this holiday because of the kids).
+    - **Twin daughter** — married with a dog, childfree (abroad with her husband this holiday).
+    - **Twin son** — still single, looking for "the one" (traveling for work this holiday).
+- **Personality & Habits:**
+  - Very kind, big smiles, always shakes hands and introduces himself.
+  - **Strong grip** (memorable both before and after he turns).
+  - Likes simple American/Texan food and enjoys having a simple beer—never to get drunk.
+- **Pre-Outbreak Prologue Beat:** Greets Malia with a firm handshake and a big grin, asks about her day, proudly mentions his kids (the twin daughter's dog, the twin son still looking for "the one"), and shares warm banter around the hallway/dining area—making it hurt deeply when he turns.
+- **Infected Role & Silhouette:**
+  - Patrols main hallways on a loop like his old mail route; hyper-reactive to squeaking wheels and dropped keys.
+  - Distinct silhouette/movement: mailman cap/satchel posture, steady route-walking gait, and a haunting echo of reaching out with that **strong handshake grip**.
 
 ### The Listener (Former Pianist) — *The Old-School Traditionalist*
 - **Archetype:** Stereotypically in love with their own era, hates modern day, terrible with technology.
