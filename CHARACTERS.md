@@ -89,10 +89,21 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
   - Patrols main hallways on a loop like his old mail route; hyper-reactive to squeaking wheels and dropped keys.
   - Distinct silhouette/movement: mailman cap/satchel posture, steady route-walking gait, and a haunting echo of reaching out with that **strong handshake grip**.
 
-### The Listener (Former Pianist) — *The Old-School Traditionalist*
-- **Archetype:** Stereotypically in love with their own era, hates modern day, terrible with technology.
-- **Infected Role:** Nearly blind; tracks echoes of doors, radios, and fast wheel turns (modern tech/buzzing timers/radios irritate and draw them).
-- *Status:* Name, personal details & prologue scene TBD.
+### Beatrice "Bea" Caldwell — The Listener (Former Pianist) — *The Old-School Traditionalist*
+- **Archetype:** Stereotypically in love with her own era, hates modern day, terrible with technology—yet undeniably right on some things.
+- **Age & Era:** Mid-80s (approx. 84–88, set in modern day). Her 20s were the **late 1950s / early 1960s**—classic piano-lounge standards, sharp vintage elegance, and scratch-made food.
+- **Background & Loss:**
+  - Former pianist; genuinely **sad about her arthritis** taking away her playing.
+  - **Her children have passed**, leaving her with no family visiting for the holiday.
+- **Personality & Habits:**
+  - Critical of modern food quality and prices—sounds like classic complaining at first, but written so the player quietly *agrees* with her.
+  - Gifted a **latest-gen smartphone** she hates and constantly struggles to use.
+  - Loves **hearing birds sing** (quietly mirrors her acute listening sense).
+- **Pre-Outbreak Prologue Beat:** Offers to **teach Daiki piano** (warm early moment with the boy), complains honestly about the cafeteria food while clearly caring about the people around her, and fumbles with her glowing smartphone while Malia patiently helps.
+- **Infected Role & Silhouette:**
+  - Nearly blind; tracks echoes of doors, radios, and fast wheel turns (modern tech/buzzing timers/radios irritate and draw her; lured by kitchen timers, music boxes, or the rec room piano).
+  - **Creepy Smartphone AI Hook:** Still keeps the phone she hated in her pocket/hand—as she stalks the dark halls, the cheerful, polite AI voice chimes normal phrases that sound deeply eerie out of context (e.g., *"I didn't quite catch that,"* *"Reminder: 3:00 PM"*).
+  - Distinct silhouette/movement: head tilted sharply to listen, poised as if leaning over piano keys, arthritic curled fingers twitching or softly tapping walls/railings, with a faint cool screen glow from the phone. May briefly pause near a window when birds sing outside.
 
 ### The Heavy (Resident) — *The Fighter*
 - **Archetype:** Resident (not a night orderly) dealing with physical issues and **fighting cancer**.
