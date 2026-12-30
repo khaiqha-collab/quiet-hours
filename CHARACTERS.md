@@ -24,6 +24,9 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
 - **Sensory & Trauma Notes:**
   - **Tinnitus & Hearing Aid:** Chronic ringing from the shootdown; muffled audio without her hearing aid.
   - **PTSD Beat:** One very light, grounded moment—enough for players to feel the echo of the shootdown without turning trauma into the centerpiece of the story.
+- **Narrative Delivery (Show, Don't Tell):**
+  - Never deliver Malia's backstory through direct exposition or info-dumps.
+  - Reveal it organically in pieces: offhand dialogue from residents (and later the boy), memorabilia around the facility (e.g., an old squadron photo, a wheelchair racing medal, a callsign patch, a spam musubi wrapper or stash of sweets in her locker/desk), and small habits or reactions.
 - **Gameplay Hooks:**
   - **Everyday Chair vs. Loaner Chair Segment:** Uses her own tuned, athletic, quiet everyday wheelchair by default—making a later forced switch to a heavy, squeaky, sluggish facility **loaner chair** a major mechanical and tension spike.
   - **Tactical Combat (Standard + Improvised Weapons):** Unlike pure helpless stealth horror, Malia fights back using her marksmanship and resourcefulness—mixing standard weapons (e.g., scarce firearms) with improvised weapons/tools from the facility, while still respecting sound discipline, positioning, and ammo economy.
