@@ -58,16 +58,26 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
 
 ## Named Infected Residents
 
-> Malia worked with and genuinely liked all four before the outbreak. Details to be fleshed out after the Boy.
+> **Setting the Stage (The Holiday & The Five Cupcakes):**
+> - Most residents are away on holiday with their families. **Malia** stayed behind—because she has no family waiting for her outside—to look after the **four residents** who also have no family to visit them.
+> - A box of **five infected cupcakes** was sent to the facility. Malia resisted eating one only because she knows her sweet tooth and was trying to cut back. The four residents each ate one.
+> - **Ending Twist:** After Malia and Daiki finally escape, the **fifth cupcake is found in Daiki's backpack**—leaving the player with immediate dread for the boy (and paying off any subtle earlier clues, like an empty/missing slot in the cupcake box).
+> - **Show, Don't Tell:** Malia worked with and genuinely liked all four before the outbreak. Their personalities, histories, and the tragedy of the outbreak should surface organically through facility details, memorabilia, and resident behavior.
+
+### Four Resident Archetypes (Assignment to Specific Enemies TBD)
+1. **The Alzheimer's Resident** — living with Alzheimer's before the outbreak.
+2. **The Old-School Traditionalist** — stereotypically in love with their own era, hates modern day, terrible with technology.
+3. **The Warm Heart** — cheery, kind, everything you want out of a beloved senior citizen.
+4. **The Fighter** — dealing with physical issues and fighting cancer.
 
 ### The Wanderer (Retired Mailman)
-- *Status:* Concept locked in `GAME_DESIGN.md`; backstory & personality TBD.
+- *Status:* Concept locked in `GAME_DESIGN.md`; archetype pairing, backstory & personality TBD.
 
 ### The Listener (Former Pianist)
-- *Status:* Concept locked in `GAME_DESIGN.md`; backstory & personality TBD.
+- *Status:* Concept locked in `GAME_DESIGN.md`; archetype pairing, backstory & personality TBD.
 
 ### The Heavy (Former Night Orderly)
-- *Status:* Concept locked in `GAME_DESIGN.md`; backstory & personality TBD.
+- *Status:* Concept locked in `GAME_DESIGN.md`; note to reconcile "Former Night Orderly" vs. "4 residents with no family" when pairing archetypes.
 
 ### The Lurker (Memory Care Resident)
-- *Status:* Concept locked in `GAME_DESIGN.md`; backstory & personality TBD.
+- *Status:* Concept locked in `GAME_DESIGN.md`; archetype pairing, backstory & personality TBD.
