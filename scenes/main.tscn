@@ -1,0 +1,818 @@
+[gd_scene load_steps=75 format=3 uid="uid://c6quiethoursmain"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/player_wheelchair.gd" id="2_player"]
+[ext_resource type="Script" path="res://scripts/wanderer_ai.gd" id="3_wanderer"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="4_hud"]
+[ext_resource type="Script" path="res://scripts/tinnitus_audio.gd" id="5_tinnitus"]
+[ext_resource type="Script" path="res://scripts/ambient_audio.gd" id="6_ambient"]
+[ext_resource type="Script" path="res://scripts/sensory_controller.gd" id="7_sensory"]
+[ext_resource type="Script" path="res://scripts/interactable.gd" id="8_interact"]
+[ext_resource type="Shader" path="res://shaders/lost_glasses.gdshader" id="9_glasses_shader"]
+[ext_resource type="Shader" path="res://shaders/tinnitus_vignette.gdshader" id="10_vignette_shader"]
+
+[sub_resource type="Environment" id="Environment_quiethours"]
+background_mode = 1
+background_color = Color(0.05, 0.055, 0.07, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.22, 0.24, 0.28, 1)
+ambient_light_energy = 0.65
+fog_enabled = true
+fog_light_color = Color(0.08, 0.09, 0.11, 1)
+fog_density = 0.028
+
+[sub_resource type="StandardMaterial3D" id="Mat_carpet"]
+albedo_color = Color(0.32, 0.29, 0.27, 1)
+roughness = 0.95
+
+[sub_resource type="StandardMaterial3D" id="Mat_tile"]
+albedo_color = Color(0.58, 0.61, 0.62, 1)
+roughness = 0.35
+
+[sub_resource type="StandardMaterial3D" id="Mat_wet"]
+transparency = 1
+albedo_color = Color(0.28, 0.48, 0.62, 0.62)
+roughness = 0.06
+metallic = 0.18
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall"]
+albedo_color = Color(0.49, 0.5, 0.48, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="Mat_ceiling"]
+albedo_color = Color(0.38, 0.39, 0.39, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="Mat_furniture"]
+albedo_color = Color(0.26, 0.23, 0.2, 1)
+roughness = 0.72
+
+[sub_resource type="StandardMaterial3D" id="Mat_bed"]
+albedo_color = Color(0.55, 0.57, 0.54, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="Mat_desk"]
+albedo_color = Color(0.34, 0.31, 0.26, 1)
+roughness = 0.6
+
+[sub_resource type="StandardMaterial3D" id="Mat_door"]
+albedo_color = Color(0.28, 0.31, 0.33, 1)
+roughness = 0.45
+
+[sub_resource type="StandardMaterial3D" id="Mat_button_red"]
+albedo_color = Color(0.9, 0.22, 0.18, 1)
+emission_enabled = true
+emission = Color(0.9, 0.22, 0.18, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="StandardMaterial3D" id="Mat_wanderer_body"]
+albedo_color = Color(0.11, 0.14, 0.2, 1)
+roughness = 0.78
+
+[sub_resource type="StandardMaterial3D" id="Mat_wanderer_satchel"]
+albedo_color = Color(0.22, 0.17, 0.12, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_board"]
+albedo_color = Color(0.84, 0.86, 0.86, 1)
+roughness = 0.4
+
+[sub_resource type="BoxShape3D" id="Shape_room_floor"]
+size = Vector3(7, 0.2, 5.5)
+
+[sub_resource type="BoxMesh" id="Mesh_room_floor"]
+size = Vector3(7, 0.2, 5.5)
+
+[sub_resource type="BoxShape3D" id="Shape_corridor_floor"]
+size = Vector3(18, 0.2, 5.6)
+
+[sub_resource type="BoxMesh" id="Mesh_corridor_floor"]
+size = Vector3(18, 0.2, 5.6)
+
+[sub_resource type="BoxShape3D" id="Shape_wet"]
+size = Vector3(2.8, 0.016, 2.5)
+
+[sub_resource type="BoxMesh" id="Mesh_wet"]
+size = Vector3(2.8, 0.016, 2.5)
+
+[sub_resource type="BoxShape3D" id="Shape_desk"]
+size = Vector3(3, 1.1, 1.2)
+
+[sub_resource type="BoxMesh" id="Mesh_desk"]
+size = Vector3(3, 1.1, 1.2)
+
+[sub_resource type="BoxShape3D" id="Shape_button"]
+size = Vector3(0.32, 0.32, 0.18)
+
+[sub_resource type="BoxMesh" id="Mesh_button"]
+size = Vector3(0.22, 0.22, 0.12)
+
+[sub_resource type="BoxShape3D" id="Shape_door"]
+size = Vector3(0.14, 2.4, 1.8)
+
+[sub_resource type="BoxMesh" id="Mesh_door"]
+size = Vector3(0.14, 2.4, 1.8)
+
+[sub_resource type="BoxShape3D" id="Shape_trigger"]
+size = Vector3(2.2, 2.4, 2.6)
+
+[sub_resource type="CapsuleShape3D" id="Shape_player"]
+radius = 0.42
+height = 1.45
+
+[sub_resource type="CapsuleShape3D" id="Shape_wanderer"]
+radius = 0.38
+height = 1.8
+
+[sub_resource type="CapsuleMesh" id="Mesh_wanderer"]
+radius = 0.36
+height = 1.75
+
+[sub_resource type="BoxMesh" id="Mesh_satchel"]
+size = Vector3(0.28, 0.32, 0.18)
+
+[sub_resource type="BoxMesh" id="Mesh_cap"]
+size = Vector3(0.42, 0.08, 0.5)
+
+[sub_resource type="SphereMesh" id="Mesh_indicator"]
+radius = 0.11
+height = 0.22
+
+[sub_resource type="ShaderMaterial" id="ShaderMat_glasses"]
+shader = ExtResource("9_glasses_shader")
+shader_parameter/blur_strength = 0.0
+shader_parameter/max_blur_radius = 14.0
+shader_parameter/lod_level = 2.8
+
+[sub_resource type="ShaderMaterial" id="ShaderMat_vignette"]
+shader = ExtResource("10_vignette_shader")
+shader_parameter/intensity = 0.0
+shader_parameter/tint_color = Color(0.08, 0.03, 0.04, 1)
+
+[sub_resource type="BoxShape3D" id="Shape_bed"]
+size = Vector3(1.1, 0.7, 2)
+
+[sub_resource type="BoxMesh" id="Mesh_bed"]
+size = Vector3(1.1, 0.7, 2)
+
+[sub_resource type="BoxShape3D" id="Shape_nightstand"]
+size = Vector3(0.6, 0.64, 0.6)
+
+[sub_resource type="BoxMesh" id="Mesh_nightstand"]
+size = Vector3(0.6, 0.64, 0.6)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_room_s"]
+size = Vector3(7.4, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_room_s"]
+size = Vector3(7.4, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_room_side"]
+size = Vector3(0.2, 3.2, 5.5)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_room_side"]
+size = Vector3(0.2, 3.2, 5.5)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_div_half"]
+size = Vector3(2.6, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_div_half"]
+size = Vector3(2.6, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_door_header"]
+size = Vector3(1.8, 0.8, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_door_header"]
+size = Vector3(1.8, 0.8, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_corr_n"]
+size = Vector3(18.4, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_corr_n"]
+size = Vector3(18.4, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_corr_s_ext"]
+size = Vector3(5.5, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_corr_s_ext"]
+size = Vector3(5.5, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_corr_w"]
+size = Vector3(0.2, 3.2, 5.6)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_corr_w"]
+size = Vector3(0.2, 3.2, 5.6)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_corr_e_seg"]
+size = Vector3(0.2, 3.2, 1.9)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_corr_e_seg"]
+size = Vector3(0.2, 3.2, 1.9)
+
+[sub_resource type="BoxShape3D" id="Shape_exit_header"]
+size = Vector3(0.2, 0.8, 1.8)
+
+[sub_resource type="BoxMesh" id="Mesh_exit_header"]
+size = Vector3(0.2, 0.8, 1.8)
+
+[sub_resource type="BoxShape3D" id="Shape_elev_floor"]
+size = Vector3(3.2, 0.2, 3.2)
+
+[sub_resource type="BoxMesh" id="Mesh_elev_floor"]
+size = Vector3(3.2, 0.2, 3.2)
+
+[sub_resource type="BoxShape3D" id="Shape_elev_back"]
+size = Vector3(0.2, 3.2, 3.4)
+
+[sub_resource type="BoxMesh" id="Mesh_elev_back"]
+size = Vector3(0.2, 3.2, 3.4)
+
+[sub_resource type="BoxShape3D" id="Shape_elev_side"]
+size = Vector3(3.2, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_elev_side"]
+size = Vector3(3.2, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_board"]
+size = Vector3(1.6, 0.9, 0.06)
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_quiethours")
+
+[node name="TinnitusAudio" type="Node" parent="."]
+script = ExtResource("5_tinnitus")
+
+[node name="AmbientAudio" type="Node" parent="."]
+script = ExtResource("6_ambient")
+
+[node name="SensoryController" type="Node" parent="."]
+script = ExtResource("7_sensory")
+tinnitus_audio_path = NodePath("../TinnitusAudio")
+glasses_rect_path = NodePath("../PostFX/GlassesBlurRect")
+vignette_rect_path = NodePath("../PostFX/TinnitusVignetteRect")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+
+[node name="RoomFloor" type="StaticBody3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 2.75)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/RoomFloor"]
+shape = SubResource("Shape_room_floor")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/RoomFloor"]
+mesh = SubResource("Mesh_room_floor")
+material_override = SubResource("Mat_carpet")
+
+[node name="CorridorFloor" type="StaticBody3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/CorridorFloor"]
+shape = SubResource("Shape_corridor_floor")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/CorridorFloor"]
+mesh = SubResource("Mesh_corridor_floor")
+material_override = SubResource("Mat_tile")
+
+[node name="WetSpill" type="StaticBody3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.008, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/WetSpill"]
+shape = SubResource("Shape_wet")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/WetSpill"]
+mesh = SubResource("Mesh_wet")
+material_override = SubResource("Mat_wet")
+
+[node name="ElevatorFloor" type="StaticBody3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, -0.1, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/ElevatorFloor"]
+shape = SubResource("Shape_elev_floor")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/ElevatorFloor"]
+mesh = SubResource("Mesh_elev_floor")
+material_override = SubResource("Mat_tile")
+
+[node name="Bed" type="StaticBody3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.35, 0.35, 3.3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Bed"]
+shape = SubResource("Shape_bed")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Bed"]
+mesh = SubResource("Mesh_bed")
+material_override = SubResource("Mat_bed")
+
+[node name="Nightstand" type="StaticBody3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.35, 0.32, 1.7)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Nightstand"]
+shape = SubResource("Shape_nightstand")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Nightstand"]
+mesh = SubResource("Mesh_nightstand")
+material_override = SubResource("Mat_furniture")
+
+[node name="NursesStationDesk" type="StaticBody3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/NursesStationDesk"]
+shape = SubResource("Shape_desk")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/NursesStationDesk"]
+mesh = SubResource("Mesh_desk")
+material_override = SubResource("Mat_desk")
+
+[node name="DryEraseBoard" type="MeshInstance3D" parent="NavigationRegion3D/NursesStationDesk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0.5)
+mesh = SubResource("Mesh_board")
+material_override = SubResource("Mat_board")
+
+[node name="BoardLabel" type="Label3D" parent="NavigationRegion3D/NursesStationDesk/DryEraseBoard"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0.04)
+text = "QUIET HOURS
+Rm 104 - Retired Mailman
+Rm 108 - Former Pianist"
+font_size = 24
+modulate = Color(0.12, 0.14, 0.16, 1)
+pixel_size = 0.0045
+
+[node name="Walls" type="Node3D" parent="NavigationRegion3D"]
+
+[node name="RoomWallSouth" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 5.6)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/RoomWallSouth"]
+shape = SubResource("Shape_wall_room_s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/RoomWallSouth"]
+mesh = SubResource("Mesh_wall_room_s")
+material_override = SubResource("Mat_wall")
+
+[node name="RoomWallWest" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 1.6, 2.75)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/RoomWallWest"]
+shape = SubResource("Shape_wall_room_side")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/RoomWallWest"]
+mesh = SubResource("Mesh_wall_room_side")
+material_override = SubResource("Mat_wall")
+
+[node name="RoomWallEast" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 1.6, 2.75)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/RoomWallEast"]
+shape = SubResource("Shape_wall_room_side")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/RoomWallEast"]
+mesh = SubResource("Mesh_wall_room_side")
+material_override = SubResource("Mat_wall")
+
+[node name="DividerLeft" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 1.6, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/DividerLeft"]
+shape = SubResource("Shape_wall_div_half")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/DividerLeft"]
+mesh = SubResource("Mesh_wall_div_half")
+material_override = SubResource("Mat_wall")
+
+[node name="DividerRight" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 1.6, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/DividerRight"]
+shape = SubResource("Shape_wall_div_half")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/DividerRight"]
+mesh = SubResource("Mesh_wall_div_half")
+material_override = SubResource("Mat_wall")
+
+[node name="DoorHeader" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/DoorHeader"]
+shape = SubResource("Shape_door_header")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/DoorHeader"]
+mesh = SubResource("Mesh_door_header")
+material_override = SubResource("Mat_wall")
+
+[node name="CorridorWallNorth" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -5.7)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/CorridorWallNorth"]
+shape = SubResource("Shape_wall_corr_n")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/CorridorWallNorth"]
+mesh = SubResource("Mesh_wall_corr_n")
+material_override = SubResource("Mat_wall")
+
+[node name="CorridorWallSouthWest" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.25, 1.6, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/CorridorWallSouthWest"]
+shape = SubResource("Shape_wall_corr_s_ext")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/CorridorWallSouthWest"]
+mesh = SubResource("Mesh_wall_corr_s_ext")
+material_override = SubResource("Mat_wall")
+
+[node name="CorridorWallSouthEast" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, 1.6, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/CorridorWallSouthEast"]
+shape = SubResource("Shape_wall_corr_s_ext")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/CorridorWallSouthEast"]
+mesh = SubResource("Mesh_wall_corr_s_ext")
+material_override = SubResource("Mat_wall")
+
+[node name="CorridorWallWest" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1, 1.6, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/CorridorWallWest"]
+shape = SubResource("Shape_wall_corr_w")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/CorridorWallWest"]
+mesh = SubResource("Mesh_wall_corr_w")
+material_override = SubResource("Mat_wall")
+
+[node name="CorridorWallEastNorth" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.6, -4.65)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/CorridorWallEastNorth"]
+shape = SubResource("Shape_wall_corr_e_seg")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/CorridorWallEastNorth"]
+mesh = SubResource("Mesh_wall_corr_e_seg")
+material_override = SubResource("Mat_wall")
+
+[node name="CorridorWallEastSouth" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.6, -0.95)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/CorridorWallEastSouth"]
+shape = SubResource("Shape_wall_corr_e_seg")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/CorridorWallEastSouth"]
+mesh = SubResource("Mesh_wall_corr_e_seg")
+material_override = SubResource("Mat_wall")
+
+[node name="ExitHeader" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 2.8, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/ExitHeader"]
+shape = SubResource("Shape_exit_header")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/ExitHeader"]
+mesh = SubResource("Mesh_exit_header")
+material_override = SubResource("Mat_wall")
+
+[node name="ElevatorBack" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.2, 1.6, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/ElevatorBack"]
+shape = SubResource("Shape_elev_back")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/ElevatorBack"]
+mesh = SubResource("Mesh_elev_back")
+material_override = SubResource("Mat_door")
+
+[node name="ElevatorNorth" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 1.6, -4.4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/ElevatorNorth"]
+shape = SubResource("Shape_elev_side")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/ElevatorNorth"]
+mesh = SubResource("Mesh_elev_side")
+material_override = SubResource("Mat_wall")
+
+[node name="ElevatorSouth" type="StaticBody3D" parent="NavigationRegion3D/Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 1.6, -1.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Walls/ElevatorSouth"]
+shape = SubResource("Shape_elev_side")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Walls/ElevatorSouth"]
+mesh = SubResource("Mesh_elev_side")
+material_override = SubResource("Mat_wall")
+
+[node name="Interactables" type="Node3D" parent="NavigationRegion3D"]
+
+[node name="UnlockButton" type="StaticBody3D" parent="NavigationRegion3D/Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96, -3.48)
+script = ExtResource("8_interact")
+prompt_text = "[E] Press Security Unlock"
+interact_id = "unlock_button"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Interactables/UnlockButton"]
+shape = SubResource("Shape_button")
+
+[node name="ButtonMesh" type="MeshInstance3D" parent="NavigationRegion3D/Interactables/UnlockButton"]
+mesh = SubResource("Mesh_button")
+material_override = SubResource("Mat_button_red")
+
+[node name="StatusLight" type="OmniLight3D" parent="NavigationRegion3D/Interactables/UnlockButton"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, -0.22)
+light_color = Color(0.95, 0.25, 0.2, 1)
+light_energy = 1.4
+omni_range = 3.2
+
+[node name="UnlockLabel" type="Label3D" parent="NavigationRegion3D/Interactables/UnlockButton"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.34, -0.02)
+text = "EXIT UNLOCK"
+font_size = 24
+pixel_size = 0.004
+
+[node name="ExitDoor" type="StaticBody3D" parent="NavigationRegion3D/Interactables"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.2, -2.8)
+script = ExtResource("8_interact")
+prompt_text = "[E] Locked — Unlock at Nurse's Station"
+interact_id = "exit_door"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Interactables/ExitDoor"]
+shape = SubResource("Shape_door")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Interactables/ExitDoor"]
+mesh = SubResource("Mesh_door")
+material_override = SubResource("Mat_door")
+
+[node name="DoorStatusLight" type="OmniLight3D" parent="NavigationRegion3D/Interactables/ExitDoor"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.15, 0)
+light_color = Color(0.95, 0.25, 0.2, 1)
+light_energy = 1.8
+omni_range = 4.5
+
+[node name="ExitLabel" type="Label3D" parent="NavigationRegion3D/Interactables/ExitDoor"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.1, 0.9, 0)
+text = "ELEVATOR EXIT"
+font_size = 28
+pixel_size = 0.0045
+
+[node name="Ceilings" type="Node3D" parent="."]
+
+[node name="RoomCeiling" type="MeshInstance3D" parent="Ceilings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, 2.75)
+mesh = SubResource("Mesh_room_floor")
+material_override = SubResource("Mat_ceiling")
+
+[node name="CorridorCeiling" type="MeshInstance3D" parent="Ceilings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, -2.8)
+mesh = SubResource("Mesh_corridor_floor")
+material_override = SubResource("Mat_ceiling")
+
+[node name="ElevatorCeiling" type="MeshInstance3D" parent="Ceilings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 3.3, -2.8)
+mesh = SubResource("Mesh_elev_floor")
+material_override = SubResource("Mat_ceiling")
+
+[node name="Lights" type="Node3D" parent="."]
+
+[node name="RoomLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, 2.8)
+light_color = Color(0.95, 0.87, 0.72, 1)
+light_energy = 1.15
+omni_range = 7.5
+shadow_enabled = true
+
+[node name="CorridorLight1" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.2, 2.85, -2.8)
+light_color = Color(0.84, 0.92, 0.96, 1)
+light_energy = 1.55
+omni_range = 9.5
+shadow_enabled = true
+
+[node name="CorridorLight2" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, -2.8)
+light_color = Color(0.82, 0.93, 0.95, 1)
+light_energy = 1.65
+omni_range = 10.0
+shadow_enabled = true
+
+[node name="CorridorLight3" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 2.85, -2.8)
+light_color = Color(0.84, 0.92, 0.96, 1)
+light_energy = 1.55
+omni_range = 9.5
+shadow_enabled = true
+
+[node name="ElevatorLight" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.6, 2.8, -2.8)
+light_color = Color(0.7, 0.95, 0.82, 1)
+light_energy = 1.5
+omni_range = 6.0
+
+[node name="ElevatorTrigger" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.8, 1.2, -2.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ElevatorTrigger"]
+shape = SubResource("Shape_trigger")
+
+[node name="PlayerWheelchair" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 3.5)
+script = ExtResource("2_player")
+ambient_audio_path = NodePath("../AmbientAudio")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerWheelchair"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0)
+shape = SubResource("Shape_player")
+
+[node name="Camera3D" type="Camera3D" parent="PlayerWheelchair"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+fov = 74.0
+
+[node name="InteractRay" type="RayCast3D" parent="PlayerWheelchair/Camera3D"]
+target_position = Vector3(0, 0, -2.5)
+collide_with_areas = false
+
+[node name="SurfaceRay" type="RayCast3D" parent="PlayerWheelchair"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+target_position = Vector3(0, -0.75, 0)
+collide_with_areas = false
+
+[node name="Waypoints" type="Node3D" parent="."]
+
+[node name="WP1" type="Marker3D" parent="Waypoints"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2, 0, -4.3)
+
+[node name="WP2" type="Marker3D" parent="Waypoints"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.5)
+
+[node name="WP3" type="Marker3D" parent="Waypoints"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, -4.3)
+
+[node name="WP4" type="Marker3D" parent="Waypoints"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, -1.2)
+
+[node name="WP5" type="Marker3D" parent="Waypoints"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2, 0, -1.2)
+
+[node name="WandererAI" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8, 0.05, -4.3)
+script = ExtResource("3_wanderer")
+player_path = NodePath("../PlayerWheelchair")
+ambient_audio_path = NodePath("../AmbientAudio")
+patrol_points = Array[NodePath]([NodePath("../Waypoints/WP1"), NodePath("../Waypoints/WP2"), NodePath("../Waypoints/WP3"), NodePath("../Waypoints/WP4"), NodePath("../Waypoints/WP5")])
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WandererAI"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("Shape_wanderer")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="WandererAI"]
+path_desired_distance = 0.55
+target_desired_distance = 0.75
+
+[node name="BodyMesh" type="MeshInstance3D" parent="WandererAI"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88, 0)
+mesh = SubResource("Mesh_wanderer")
+material_override = SubResource("Mat_wanderer_body")
+
+[node name="MailSatchel" type="MeshInstance3D" parent="WandererAI"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 0.92, 0.04)
+mesh = SubResource("Mesh_satchel")
+material_override = SubResource("Mat_wanderer_satchel")
+
+[node name="MailCap" type="MeshInstance3D" parent="WandererAI"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.72, -0.06)
+mesh = SubResource("Mesh_cap")
+material_override = SubResource("Mat_wanderer_body")
+
+[node name="DebugIndicator" type="MeshInstance3D" parent="WandererAI"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.08, 0)
+mesh = SubResource("Mesh_indicator")
+
+[node name="PostFX" type="CanvasLayer" parent="."]
+layer = 1
+
+[node name="GlassesBlurRect" type="ColorRect" parent="PostFX"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+material = SubResource("ShaderMat_glasses")
+
+[node name="TinnitusVignetteRect" type="ColorRect" parent="PostFX"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+material = SubResource("ShaderMat_vignette")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 2
+script = ExtResource("4_hud")
+
+[node name="TopLeft" type="MarginContainer" parent="HUD"]
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 14.0
+offset_right = 560.0
+offset_bottom = 48.0
+
+[node name="SensoryBadge" type="Label" parent="HUD/TopLeft"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.86, 0.65, 0.92)
+theme_override_font_sizes/font_size = 14
+text = ""
+
+[node name="TopRight" type="MarginContainer" parent="HUD"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -250.0
+offset_top = 14.0
+offset_right = -18.0
+offset_bottom = 128.0
+grow_horizontal = 0
+
+[node name="DebugLabel" type="Label" parent="HUD/TopRight"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.88, 0.9, 0.82)
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 2
+text = "AI: PATROL"
+
+[node name="MarginContainer" type="MarginContainer" parent="HUD"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_top = -78.0
+offset_right = 680.0
+offset_bottom = -16.0
+grow_vertical = 0
+
+[node name="BottomLeft" type="VBoxContainer" parent="HUD/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="StaminaBar" type="ProgressBar" parent="HUD/MarginContainer/BottomLeft"]
+custom_minimum_size = Vector2(220, 8)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+
+[node name="ControlsLabel" type="Label" parent="HUD/MarginContainer/BottomLeft"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.9, 0.92, 0.72)
+theme_override_font_sizes/font_size = 12
+text = "WASD: Roll & Turn   Shift: Push Hard   Space: Silent Brake   E: Interact   T: Tinnitus (Veteran)   G: Lost Glasses (Boy)"
+
+[node name="CenterPrompt" type="CenterContainer" parent="HUD"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = 28.0
+offset_right = 220.0
+offset_bottom = 66.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PromptLabel" type="Label" parent="HUD/CenterPrompt"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.94, 0.82, 0.96)
+theme_override_font_sizes/font_size = 18
+text = ""
+
+[node name="StatusOverlay" type="PanelContainer" parent="HUD"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -70.0
+offset_right = 240.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="HUD/StatusOverlay"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="HUD/StatusOverlay/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+text = "Caught"
+
+[node name="SubLabel" type="Label" parent="HUD/StatusOverlay/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+text = "Resetting..."
