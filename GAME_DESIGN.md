@@ -4,7 +4,8 @@
 **Engine:** Godot 4 (4.3+, GDScript, Forward+)  
 **Target Platform:** PC (Steam)  
 **Repository:** `khaiqha-collab/quiet-hours`  
-**Character Bible:** See [CHARACTERS.md](CHARACTERS.md) for character names, backstories, voices, relationships, and gameplay hooks.
+**Character Bible:** See [CHARACTERS.md](CHARACTERS.md) for character names, backstories, voices, relationships, and gameplay hooks.  
+**Storyboard:** See [STORYBOARD.md](STORYBOARD.md) for the full act-by-act narrative and gameplay beat sheet.
 
 ## Core Pillars
 1. **Perspective as Gameplay:** Disability and sensory limits are the lens through which capable characters solve problems—never the monster or the punchline.
