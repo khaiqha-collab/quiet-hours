@@ -3,7 +3,8 @@
 **Genre:** Intimate Survival Horror / Dual-Perspective Thriller  
 **Engine:** Godot 4 (4.3+, GDScript, Forward+)  
 **Target Platform:** PC (Steam)  
-**Repository:** `khaiqha-collab/quiet-hours`
+**Repository:** `khaiqha-collab/quiet-hours`  
+**Character Bible:** See [CHARACTERS.md](CHARACTERS.md) for character names, backstories, voices, relationships, and gameplay hooks.
 
 ## Core Pillars
 1. **Perspective as Gameplay:** Disability and sensory limits are the lens through which capable characters solve problems—never the monster or the punchline.
