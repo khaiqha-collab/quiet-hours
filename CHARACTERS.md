@@ -105,11 +105,22 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
   - **Creepy Smartphone AI Hook:** Still keeps the phone she hated in her pocket/hand—as she stalks the dark halls, the cheerful, polite AI voice chimes normal phrases that sound deeply eerie out of context (e.g., *"I didn't quite catch that,"* *"Reminder: 3:00 PM"*).
   - Distinct silhouette/movement: head tilted sharply to listen, poised as if leaning over piano keys, arthritic curled fingers twitching or softly tapping walls/railings, with a faint cool screen glow from the phone. May briefly pause near a window when birds sing outside.
 
-### The Heavy (Resident) — *The Fighter*
-- **Archetype:** Resident (not a night orderly) dealing with physical issues and **fighting cancer**.
-- **Visual & Audio Hook:** Associated with **medical equipment** (e.g., IV stand, brace/heavy gear) that makes their slow, relentless silhouette unmistakable and eerie.
-- **Infected Role:** Slow but imposing/armored; forces open lightly barricaded doors; holds master keycard (or key access—to reconcile in level design).
-- *Status:* Name, personal details & prologue scene TBD.
+### Ray Okafor — The Heavy (Resident) — *The Fighter*
+- **Archetype:** Tough, self-made resident (not a night orderly) facing **terminal cancer** with zero self-pity and no regrets. Called *The Fighter* for his quiet battle against cancer.
+- **Background & Secret Wealth:**
+  - Never married, no kids—no family visiting for the holiday.
+  - Nothing was handed to him. Didn't get good grades, so he took the job nobody wanted at a **car factory**: **AC and industrial cooling** (not even building the cars). He mastered it so well that he saved the company millions in energy costs.
+  - Lived humbly and became **secretly wealthy** (well above average, not absurdly rich).
+  - **Has quietly willed his money to Malia**, who has no idea. He deeply respects her, though he only lets it show slightly.
+- **Medical Conditions & Subtle Hospice Clues:**
+  - **Terminal cancer**, quietly in **hospice care**—never stated directly.
+  - Subtle real-world details only players in the know catch: a **comfort kit** box, a **POLST/DNR sheet** tucked inside a folder on his nightstand, or a small hospice card/magnet on his drawer.
+- **Pre-Outbreak Prologue Beat:** Understated, dry humor; refuses to be pitied; shows a quiet flash of respect for Malia (a rare nod, remembering something small she cares about) right before he takes one of the cupcakes.
+- **Infected Role, Medical Equipment & Silhouette:**
+  - Slow but imposing/armored; forces open lightly barricaded doors; holds the **master keycard** (dropped/tangled on his IV pole or cart during the outbreak chaos).
+  - **Medical Gear (Sad Alive → Terrifying Infected):**
+    - **Rolling IV pole & infusion pump:** Quiet, sad fixture beside his chair when alive → towering, jagged metal silhouette slamming against doorframes, casters rattling down tile, pump letting out an erratic low-battery *beep... beep...* in the dark.
+    - **Wheeled oxygen tank & nasal cannula:** Calm, faint *hiss* in the prologue → ragged, echoing *hiss... clank... scrape* down empty corridors when hunting.
 
 ### The Lurker (Memory Care Resident) — *The Alzheimer's Resident*
 - **Archetype:** Living with **Alzheimer's** before the outbreak.
