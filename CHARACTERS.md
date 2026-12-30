@@ -34,15 +34,25 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
 
 ---
 
-### The Young Boy (Name TBD)
+### Daiki "Danny" Sato (The Young Boy)
 
-- **Status:** In progress — next character to flesh out.
-- **Known So Far:**
-  - Visiting kid doing **community service hours** for a small crime he was pressured into committing.
-  - Has visited the facility a couple of times before (already has an early rapport with Malia).
-  - Wears glasses (**Lost Glasses Sequence**—heavy blur shader until recovered).
-  - Small and quick: squeezes through vents, crawls behind toppled shelving, unlocks barricaded doors from the opposite side, reaches high items.
-  - Malia views him like a little brother.
+- **Age:** 12
+- **Background:** Half Japanese, half white. Raised by a **single mom** who is waiting for him outside.
+- **Physicality & Appearance:** Pudgy and clumsy. Wears glasses. Deliberately contrasts with Malia's athletic control—the player should physically *feel* the shift from a calm military athlete to an awkward, unadapted kid.
+- **Personality & Voice:**
+  - Nerdy, loves comic books, observant (strong attention to detail).
+  - Nervous and terrified of the infected; **sniffles a lot** when scared.
+  - Cowers under pressure—it's why bullies were able to peer-pressure him into **flooding the school**.
+  - **Comfort foods:** Fried chicken and katsu (parallel to Malia's spam musubi and sweets).
+- **Nickname & Relationship to Malia:** Goes by **Danny** at school; Malia calls him *Dan* / *Little Man* / *Little Bruddah* and treats him like a little brother. He's at the facility doing **community service hours** for flooding the school and has visited a couple of times before the outbreak.
+- **Character Arc:** Starts timid, clumsy, and prone to freezing up under pressure. Through Malia's steady guidance (and her CSAR "leave no one behind" ethos), he learns to stop cowering. His payoff moment happens when he's **separated from Malia**—forcing him to be brave and act on his own to save *her* (e.g., when she's stuck in the squeaky loaner chair).
+- **Core Thematic Inversion:** Flips the default trope—the **wheelchair-using veteran** is the calm, capable, strong protector, while the **able-bodied kid** is the clumsy, overwhelmed one who has to grow into bravery.
+- **Gameplay Hooks:**
+  - **Clumsy Physical Feel:** Heavy/uneven footsteps, bumping into furniture or knocking over clutter if he rushes; sniffling and shaky breathing that can give him away (calm-down / hold-breath beat); weaker grip and awkward vent-squeezing/climbing rather than effortless stealth-ninja movement.
+  - **Wheelchair-Barrier Sequence:** At least one sequence Malia physically *cannot* perform because of her wheelchair, requiring Danny to step up and push through it.
+  - **Lost Glasses Sequence:** Loses his glasses right as panic spikes—heavy blur shader makes navigation disorienting, forcing him to rely on sound, memory, and his **comic-nerd attention to detail** (remembering room layouts, color shapes, and landmark patterns).
+  - **Nerd / Observer Edge:** Reads facility maps and vent diagrams well, spots small visual details, and improvises clever little distractions.
+  - **Co-op Combat Synergy:** Works directly with Malia as a two-person unit—**reloading ammo for her** and **pushing her wheelchair around while she shoots**.
 
 ---
 
