@@ -122,7 +122,17 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
     - **Rolling IV pole & infusion pump:** Quiet, sad fixture beside his chair when alive → towering, jagged metal silhouette slamming against doorframes, casters rattling down tile, pump letting out an erratic low-battery *beep... beep...* in the dark.
     - **Wheeled oxygen tank & nasal cannula:** Calm, faint *hiss* in the prologue → ragged, echoing *hiss... clank... scrape* down empty corridors when hunting.
 
-### The Lurker (Memory Care Resident) — *The Alzheimer's Resident*
-- **Archetype:** Living with **Alzheimer's** before the outbreak.
-- **Infected Role:** Sits motionless in dining chairs or beds until approached too closely.
-- *Status:* Name, personal details & prologue scene TBD.
+### Gary Kowalski — The Lurker (Memory Care Resident) — *The Alzheimer's Resident*
+- **Archetype:** Living with **Alzheimer's** before the outbreak—flawed, ordinary, and quietly tragic.
+- **Background & Family:**
+  - Has **many kids**, though **only one son still stays in touch**. That son acted as his caregiver until it became too much; he still stays in touch but couldn't visit for the holiday.
+  - **Wasn't a good dad** (not abusive—just not a good father).
+- **Personality & Daily Habits:**
+  - Likes **hamburgers** and **watching reruns of old shows**.
+  - Deals with bowel problems, scratches himself, dresses awkwardly (crooked collar/misbuttoned shirt, mismatched slippers), and mixes up his medication.
+  - **In his lucid moments, he is genuinely nice.** When his memory falters, it's simply sad.
+- **Pre-Outbreak Prologue Beat:** One brief lucid flash where he's kind (maybe lighting up about hamburgers or asking warmly about Malia/his son), followed by a sad slip where Malia gently helps straighten his shirt or keep his meds from getting mixed up.
+- **Infected Role, Silhouette & Unique Gameplay Beat:**
+  - Sits motionless in dining chairs or beds until approached too closely (forces players to scan rooms carefully from doorways before rolling in).
+  - Distinct silhouette/movement: awkward crooked/misbuttoned clothes and mismatched slippers, slumped motionless staring at a **dead or static-glowing TV** (echoing his reruns), subtle idle **scratching** or slow rocking/twitching hand tell before lunging.
+  - **Alzheimer's Chase-Forget Beat:** Even as an infected resident, during a chase he can **actually forget about Malia and Daiki mid-pursuit**—stopping, blinking/drifting in confusion, and wandering back toward a chair or TV. Both unsettling and quietly heartbreaking.
