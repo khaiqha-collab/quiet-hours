@@ -68,6 +68,18 @@ An isolated, mid-sized assisted living facility is locked down after an infectio
 - **AI-Directed Partner:** During shared gameplay, the Boy is AI-directed with simple contextual commands (*Follow*, *Stay / Hide*, *Send Through Vent*, *Unlock / Retrieve*).
 - **Dedicated Playable Sequence:** The player takes direct control of the Boy only during his dedicated solo sequence(s)—most notably the **Lost Glasses** sequence.
 
+### Saving & Checkpoints (Hybrid)
+- **Manual Saves (Safe Hubs):** Save at the **Central Nurse's Station** (and later safe rooms, e.g., before the Basement wing) by interacting with the **shift log / clipboard**.
+  - *Unsafe-State Lock:* Manual saving is blocked during active chases, grabs, or when a named resident is inside or at the doorway of the hub.
+  - *Save Slots:* 3 manual save slots plus 1 separate rolling autosave slot to prevent a single low-health save from ruining a run.
+- **Automatic Checkpoints:** Written automatically at:
+  1. First entry into each major wing (Dining Hall, Memory Care, Physical Therapy, Basement).
+  2. Start of Danny's **Lost Glasses** solo sequence, and immediately after recovering his glasses.
+  3. Immediately before the **Act 4 finale** vs. **The Heavy**.
+  4. Key narrative beat transitions (including scripted tinnitus/hearing-aid shifts).
+- **Persistent State:** Both characters' health/injury state, active inventory slots (2–4 tools), conserved 9mm ammo, unlocked doors/bypasses, collected key items, trapped or triggered resident states, and active sensory state.
+- **Anti-Softlock on Reload:** Reloading resets enemy patrol positions to safe routes away from the spawn point to avoid instant-grab loops, and preserves the Act 4 emergency ammo guarantee.
+
 ## Planned Facility Layout (Interconnected Hub)
 1. **Central Nurse's Station & Lobby:** Safe-ish hub with sightlines down three wings and a dry-erase board listing resident names/rooms.
 2. **Dining Hall & Kitchen:** Loud tile floors, stainless steel distractions, improvised weapons, locked pantry vents.
