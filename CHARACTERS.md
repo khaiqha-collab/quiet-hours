@@ -53,6 +53,7 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
   - **Lost Glasses Sequence:** Loses his glasses right as panic spikes—heavy blur shader makes navigation disorienting, forcing him to rely on sound, memory, and his **comic-nerd attention to detail** (remembering room layouts, color shapes, and landmark patterns).
   - **Nerd / Observer Edge:** Reads facility maps and vent diagrams well, spots small visual details, and improvises clever little distractions.
   - **Co-op Combat Synergy:** Works directly with Malia as a two-person unit—**reloading ammo for her** and **pushing her wheelchair around while she shoots**.
+  - **Living Backpack (Inventory & Autonomous Snacking):** Danny's backpack visibly holds his actual belongings throughout the game—dog-eared comic book, crinkling snack stash, spare glasses case/lens cloth, community-service clipboard & mom's sticky note, small flashlight/key items, and spare 9mm mags for Malia. He **eats snacks out of it autonomously** during quiet hubs, calm breaths, and post-scare beats—conditioning the player to tune out his rummaging before the ending spill reveals the **5th cupcake** tucked beneath them the entire night.
 
 ---
 
@@ -61,7 +62,7 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
 > **Setting the Stage (The Holiday & The Five Cupcakes):**
 > - Most residents are away on holiday with their families. **Malia** stayed behind—because she has no family waiting for her outside—to look after the **four residents** who also have no family to visit them.
 > - A box of **five infected cupcakes** was sent to the facility. Malia resisted eating one only because she knows her sweet tooth and was trying to cut back. The four residents each ate one.
-> - **Ending Twist:** After Malia and Daiki finally escape, the **fifth cupcake is found in Daiki's backpack**—leaving the player with immediate dread for the boy (and paying off any subtle earlier clues, like an empty/missing slot in the cupcake box).
+> - **Ending Twist:** After Malia and Daiki finally escape, his backpack tips and **spills out onto the dawn concrete** alongside the familiar snacks, comic book, and gear the player watched him use all night. He gathers everything back up—casually tossing the **5th cupcake** (still sealed, slightly smushed) right back inside with his snacks.
 > - **Show, Don't Tell:** Malia worked with and genuinely liked all four before the outbreak. Their personalities, histories, and the tragedy of the outbreak should surface organically through facility details, memorabilia, and resident behavior.
 
 > **Pre-Outbreak Prologue (Meet Everyone Alive):**
@@ -136,3 +137,54 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
   - Sits motionless in dining chairs or beds until approached too closely (forces players to scan rooms carefully from doorways before rolling in).
   - Distinct silhouette/movement: awkward crooked/misbuttoned clothes and mismatched slippers, slumped motionless staring at a **dead or static-glowing TV** (echoing his reruns), subtle idle **scratching** or slow rocking/twitching hand tell before lunging.
   - **Alzheimer's Chase-Forget Beat:** Even as an infected resident, during a chase he can **actually forget about Malia and Daiki mid-pursuit**—stopping, blinking/drifting in confusion, and wandering back toward a chair or TV. Both unsettling and quietly heartbreaking.
+
+---
+
+## Optional Lore & Memorabilia (Option C — Hybrid)
+
+> **Interaction Rule (Option C):**
+> - No glowing collectible markers, no *"Document 4 of 12"* checklist, and no exposition dumps.
+> - Most props are **purely visual/diegetic** (players lean in or spot them naturally in passing).
+> - Only select warm, human props trigger a **single quiet line** from Malia or Danny.
+> - **Strictly silent (never commented on):** Ray's unopened estate-attorney envelope / `"M. Kahale"` note, hospice comfort kit/magnet, blank delivery log line, the four empty cupcake liners, and anything involving the 5th cupcake.
+
+### Malia Kahale ("Mochi") — *Nurse's Station & Staff Locker*
+- **Framed family wall / folded photo strip:** Multiple generations in uniform, with her own HH-60 photo tucked at the edge.
+- **Scuffed wheelchair racing gloves & spare push-rim tape:** In her cubby/gear bag—underscores her athletics and makes losing her everyday chair in Act 3 hit harder.
+- **Half-used Costco-sized bag of Hi-Chews / mochi crunch** behind boring binder files, sticky note: *"NO. AFTER SHIFT."*
+- **Unopened holiday card from a former squadron mate** / VA reminder magnet.
+
+### Daiki "Danny" Sato — *Backpack, Sign-in Desk & Break Room*
+- **School community-service log sheet:** *"Restitution hrs: 24 — Maintenance incident (Bldg C restroom)."*
+- **Dog-eared comic book / laminated comic-con badge** with tiny margin notes and floor-plan doodles (reinforces his Lost Glasses memory edge).
+- **Creased sticky note from his mom** on the sign-in clipboard: *"Pickup 7:30. Don't forget your spare lenses in the side pocket. I'll get katsu."*
+- **Small grease-stained receipt** or doodle of a kaiju wearing crooked glasses.
+
+### Walt Briggs (The Wanderer) — *His Room & Hallway Edge*
+- **Two contrasting wedding photos:** Second wife framed front-and-center on the nightstand (laughing in a driveway); first marriage reduced to a faded bowling trophy or crossed-out number in an old address book.
+- **Three holiday items on a small corkboard:** Crayon drawing from the eldest daughter's kids (*"Merry Xmas Papa Walt"*), photo of the twin daughter's dog in a sweater, and a postmarked card/receipt from the twin son (*"Still no luck on a date, Dad—next month for sure"*).
+- **Worn brass mailbox key** on a leather fob, half-finished crossword, empty bottle of plain Texas beer (or hometown diner coaster).
+
+### Beatrice "Bea" Caldwell (The Listener) — *Rec Room & Her Nightstand*
+- **Yellowed 1961 lounge program / vinyl sleeve** with her name in small serif type, next to **compression gloves** and an empty bottle of arthritis cream.
+- **Hand-annotated birdwatching card** taped at eye level near the Dining Hall window (pencil checkmarks beside *wren*, *robin*, *mourning dove*).
+- **Handwritten flour-stained recipe card** shoved beside a depressing plastic cafeteria menu printout.
+- **Brand-new smartphone box** still inside its glossy gift bag at the bottom of her closet, sticky note: *"just tap the little circle."*
+
+### Ray Okafor (The Heavy) — *His Room & Utility Closet*
+- **Framed trade-magazine clipping** (*"Energy Recovery Retrofit — Plant 4 Cooling"*) beside a faded Polaroid of him in a hard hat by giant chiller pipes.
+- **Comically frugal nightstand:** Battered watch with a replaced strap, old library book, plain ceramic mug.
+- **Unopened Manila envelope** from an estate attorney tucked under HVAC manuals (*"WILL & TESTAMENT — COPY"*), corner of a yellow sticky note reading **`M. Kahale`** — **strictly silent**.
+- **Small cardboard comfort-kit box / discreet hospice magnet** — **strictly silent**.
+
+### Gary Kowalski (The Lurker) — *Memory Care Lounge & His Room*
+- **Mismatched slippers & misbuttoned cardigan** draped over a chair, plus a labeled pill organizer with **Tuesday/Thursday accidentally swapped**.
+- **Wall of framed family photos with dust rings where older frames were never updated:** Many kids in an 80s snapshot, but only **one** recent card from his tired son (*"Sorry I missed the holiday, Dad. Long week. I'll call Sunday."*).
+- **Faded diner napkin / burger wrapper** in a coat pocket beside a scratched VHS/DVD case of an old sitcom rerun.
+- **Half-written unsent birthday card** in a drawer, handwriting trailing off mid-apology.
+
+### The Facility & The Five Cupcakes — *Strictly Silent*
+- **Blank delivery log line** at the front desk: illegible courier scribble, *"Sender: —"*, *"Item: Bakery box (5 count)"*.
+- **Four smudged cellophane wrappers / tiny foil liners** tucked in the trash near each resident's spot after they turn.
+- **Small grease spot on a shelf** near Danny's community-service cart—no cutscene, no audio sting.
+

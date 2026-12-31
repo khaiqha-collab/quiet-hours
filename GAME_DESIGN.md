@@ -63,6 +63,8 @@ An isolated, mid-sized assisted living facility is locked down after an infectio
   - *Throwables / Lures:* Keys, kitchen timers, music boxes, and loose hardware to pull residents off patrol routes.
   - *Barricades & Locks:* Wheelchair footrest wedges and door latches to stall pursuers briefly.
   - *Improvised Defense:* Facility gear (e.g., extinguisher bursts, poles, heavy objects) to stagger residents and break contact.
+- **Danny's Living Backpack:** Danny's backpack visibly holds his everyday items (dog-eared comic book, crinkling snack stash, spare glasses case/lens cloth, community-service log & mom's note, small tools) plus spare 9mm mags for Act 4 co-op reloads. He **autonomously eats snacks** out of it during quiet beats across Acts 1–4, making the ending backpack spill deeply jarring when the **5th cupcake** tumbles out with everything else.
+- **Optional Lore & Memorabilia (Option C — Hybrid):** Environmental storytelling props scattered through the facility (no glowing checklist or exposition dumps). Most are purely visual/diegetic; select warm human props trigger a quiet single-line reaction from Malia or Danny. Ray's hospice/will clues and all cupcake clues remain strictly silent.
 
 ### Veteran ↔ Boy Partnership
 - **AI-Directed Partner:** During shared gameplay, the Boy is AI-directed with simple contextual commands (*Follow*, *Stay / Hide*, *Send Through Vent*, *Unlock / Retrieve*).

@@ -7,6 +7,8 @@ Act-by-act narrative and gameplay beat sheet for *Quiet Hours*, designed to be r
 - **Core Thematic Inversion:** **Malia** (45, wheelchair-using former HH-60 CSAR pilot and wheelchair athlete) is the calm, capable, physically strong protector. **Danny** (12, able-bodied community-service kid) is clumsy, nervous, and prone to freezing up—until he grows into bravery to save her.
 - **Body & Chair Continuity:** Most of the game is played in Malia's tuned, smooth everyday wheelchair so players feel it as an extension of her body. Losing it mid-game—forcing a vulnerable **crawl** followed by a heavy, squeaky **loaner chair**—creates a visceral mechanical and emotional dip, contrasting directly with Danny's *chosen* crawl later.
 - **Unexplained Outbreak:** Neither Malia nor Danny ever learn what caused the outbreak. Only attentive players connect the mysteriously delivered box of 5 cupcakes to the four infected residents—making the final silent reveal land as both a clue and a chill.
+- **Memorabilia (Option C — Hybrid Inspection):** Optional world props are never glowing checklists or lore dumps. Most memorabilia is **purely visual/diegetic**; only select warm, human props trigger a quiet single-line reaction from Malia or Danny. **Ray's will/hospice clues, the blank delivery log, the four cupcake liners, and anything involving the 5th cupcake remain strictly silent.**
+- **Danny's Living Backpack:** Danny carries his real inventory (comic book, snack stash, spare lens cloth, community-service log/mom's note, small tools, spare 9mm mags) and **eats snacks from it autonomously** during calm beats—training the player to ignore the zipper and crinkle until the ending spill drops everything onto the dawn concrete.
 
 ---
 
@@ -118,17 +120,29 @@ flowchart LR
 - Using Ray's master keycard to start the **service lift / exit corridor** triggers a final rolling gauntlet toward the exit.
 - **Two-Person CSAR Unit:** **Danny pushes Malia's wheelchair** around cover while she aims, braces against recoil, and fires back down the corridor until the service exit door clears. The player **presses a button to call Danny for a reload**, managing timing and cover so he isn't exposed when handing over a fresh mag.
 
-### Beat 4.3 — Escape & The 5th-Cupcake Twist
+### Beat 4.3 — Escape & The 5th-Cupcake Twist (Backpack Spill)
 - Malia and Danny stumble out through the service exit into cold dawn air—no sirens, no cavalry, just quiet exhaustion and survival.
 - Neither character knows what caused the outbreak.
-- **Final Image (Silent Reveal):** Danny sets his backpack down to catch his breath. It tips/unzips slightly open, and the camera holds quietly on the **5th cupcake—still uneaten, still in its packaging, slightly smushed**—tucked beside his comic book.
-- No line of dialogue. No explanation. Just wind, stillness, and a hard cut to black.
+- **Final Image (Silent Reveal):** Danny drops his backpack in exhaustion. It tips over and **spills across the concrete**—the familiar dog-eared comic book, crumpled snack wrappers, spare lens cloth, community-service clipboard, empty mag pouch, and… **the 5th cupcake** (still sealed, slightly smushed), sitting right in the middle of the junk he's been digging through all night.
+- No zoom. No horror sting. No dialogue. Just wind and stillness.
+- **The Casual Pack-Back-In:** Danny crouches down and **puts everything back inside**, one by one—including casually scooping up the cupcake and tossing it right back in with the rest of his snacks before zipping the bag shut. Hard cut to black.
+
+---
+
+## Autonomous Snack Beats (Danny's Backpack Conditioning)
+Danny reaches into his backpack and eats snacks on his own during quiet/recovery beats so the player tunes out the zipper and crinkle before Act 4's reveal:
+- **Act 1 (Prologue):** Chews nervously while waiting at the front desk or checking off his clipboard.
+- **Act 2 (Safe Hub / Post-PTSD Beat):** Unzips the bag after a scare or at the Nurse's Station—rummaging past something unseen and pulling out a crinkling wrapper.
+- **Act 3 (Post-Reunion):** Shaking hands, pulling a squashed snack out to ground himself after surviving Bea and recovering his glasses.
+- **Act 4 (Calm Breath Before the Lift):** One quick bite right before the push-and-reload climax—same bag he reaches into for Malia's fresh 9mm magazines.
 
 ---
 
 ## Beat Checklist (Coverage vs. Design Pillars)
 - [x] Pre-outbreak playable interactions with all 4 residents + Danny
 - [x] Show, don't tell (Malia's CSAR/sweet-tooth memorabilia, Ray's hospice clues & unspoken wealth, unexplained cupcake vector)
+- [x] Option C memorabilia (mostly purely visual/diegetic; quiet 1-line reactions on warm human props; Ray's will/hospice and cupcake clues strictly silent)
+- [x] Danny's living backpack inventory + autonomous snack beats across Acts 1–4
 - [x] Thematic inversion (calm strong veteran ↔ clumsy growing kid)
 - [x] Smooth everyday chair → forced crawl → squeaky loaner chair → recovered chair for finale
 - [x] Malia's light PTSD beat (vent bang + spinning shadow + Danny grounding her)
@@ -136,4 +150,4 @@ flowchart LR
 - [x] Danny's Lost Glasses sequence (blur shader + Bea's AI/glow + comic-nerd memory)
 - [x] Distinct infected silhouettes/behaviors (Walt handshake grip, Bea smartphone AI + birds, Ray IV pole/oxygen cart + hospice death, Gary static TV + chase-forget)
 - [x] Co-op push-and-reload climax
-- [x] Ending twist (5th cupcake uneaten, packaged, slightly smushed in Danny's backpack)
+- [x] Ending twist (backpack spills onto dawn concrete; Danny casually packs the uneaten, sealed, slightly smushed 5th cupcake back in with his snacks)
