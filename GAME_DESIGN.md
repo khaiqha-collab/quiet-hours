@@ -39,6 +39,30 @@ An isolated, mid-sized assisted living facility is locked down after an infectio
 | **The Heavy** | Resident (Fighting Cancer, Medical Gear) | Slow but armored/imposing; forces open lightly barricaded doors; holds master keycard. | Distract into a corner or trap inside a locked wing. |
 | **The Lurker** | Memory Care Resident | Sits motionless in dining chairs or beds until approached too closely. | Scan rooms carefully from doorways before rolling in. |
 
+## Core Systems & Mechanics
+
+### Combat & Escaping
+- **Non-Lethal Until the Finale:** None of the named residents can be killed until the final-phase gunfight with **The Heavy**.
+- **Combat to Escape:** Encounters with other residents allow defensive and tactical combat—staggering, shoving, breaking grabs, knocking back, or using improvised medical/facility tools—strictly to create openings to escape or trap them behind doors.
+- **Light Resource Conservation:** Weapons, improvised tools, and ammunition exist and reward conservation (ammo saved through the facility pays off in the finale), though resource management is a tension layer rather than the primary focus of the game.
+
+### Health & Injury System
+- **Health Pool & Injuries:** Both characters use a health and injury system rather than one-hit instant failure. Damage comes from grabs, strikes, or mistimed escapes; injuries affect pacing and tension (e.g., heavier breathing, stamina recovery penalty, or tinnitus flare-ups when badly hurt).
+- **Asymmetric Durability:** **The Boy has significantly less health than The Veteran.** Protecting him is a constant tactical consideration—leaving him exposed or unguarded carries much higher risk than taking a glancing hit as the Veteran.
+- **Recovery:** Bandages and basic medical supplies found in nurse stations, cabinets, and carts patch injuries and restore health.
+
+### Inventory, Tools & Hearing Aid Maintenance
+- **Small, Grounded Inventory:** A compact set of carry slots (2–4 active slots) keeps choices deliberate and avoids RPG clutter.
+- **Hearing Aid (Maintained Item):** The Veteran's hearing aid is an active piece of gear the player must maintain—managing battery life with sparse replacement batteries (and potentially knocking it loose/requiring readjustment after hard hits or grabs). Losing audio clarity pushes the player back onto visual cues until it is restored.
+- **Distractions & Utility Tools:**
+  - *Throwables / Lures:* Keys, kitchen timers, music boxes, and loose hardware to pull residents off patrol routes.
+  - *Barricades & Locks:* Wheelchair footrest wedges and door latches to stall pursuers briefly.
+  - *Improvised Defense:* Facility gear (e.g., extinguisher bursts, poles, heavy objects) to stagger residents and break contact.
+
+### Veteran ↔ Boy Partnership
+- **AI-Directed Partner:** During shared gameplay, the Boy is AI-directed with simple contextual commands (*Follow*, *Stay / Hide*, *Send Through Vent*, *Unlock / Retrieve*).
+- **Dedicated Playable Sequence:** The player takes direct control of the Boy only during his dedicated solo sequence(s)—most notably the **Lost Glasses** sequence.
+
 ## Planned Facility Layout (Interconnected Hub)
 1. **Central Nurse's Station & Lobby:** Safe-ish hub with sightlines down three wings and a dry-erase board listing resident names/rooms.
 2. **Dining Hall & Kitchen:** Loud tile floors, stainless steel distractions, improvised weapons, locked pantry vents.
