@@ -88,7 +88,7 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
 - **Pre-Outbreak Prologue Beat:** Greets Malia with a firm handshake and a big grin, asks about her day, proudly mentions his kids (the twin daughter's dog, the twin son still looking for "the one"), and shares warm banter around the hallway/dining area—making it hurt deeply when he turns.
 - **Infected Role & Silhouette:**
   - Patrols main hallways on a loop like his old mail route; hyper-reactive to squeaking wheels and dropped keys.
-  - Distinct silhouette/movement: mailman cap/satchel posture, steady route-walking gait, and a haunting echo of reaching out with that **strong handshake grip**.
+  - Distinct silhouette/movement: **faded postal-blue uniform shirt/cap (torn)** + tan leather satchel, steady route-walking gait, and a haunting echo of reaching out with that **strong handshake grip**. Reacts to Malia's flashlight beam.
 
 ### Beatrice "Bea" Caldwell — The Listener (Former Pianist) — *The Old-School Traditionalist*
 - **Archetype:** Stereotypically in love with her own era, hates modern day, terrible with technology—yet undeniably right on some things.
@@ -102,9 +102,9 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
   - Loves **hearing birds sing** (quietly mirrors her acute listening sense).
 - **Pre-Outbreak Prologue Beat:** Offers to **teach Daiki piano** (warm early moment with the boy), complains honestly about the cafeteria food while clearly caring about the people around her, and fumbles with her glowing smartphone while Malia patiently helps.
 - **Infected Role & Silhouette:**
-  - Nearly blind; tracks echoes of doors, radios, and fast wheel turns (modern tech/buzzing timers/radios irritate and draw her; lured by kitchen timers, music boxes, or the rec room piano).
-  - **Creepy Smartphone AI Hook:** Still keeps the phone she hated in her pocket/hand—as she stalks the dark halls, the cheerful, polite AI voice chimes normal phrases that sound deeply eerie out of context (e.g., *"I didn't quite catch that,"* *"Reminder: 3:00 PM"*).
-  - Distinct silhouette/movement: head tilted sharply to listen, poised as if leaning over piano keys, arthritic curled fingers twitching or softly tapping walls/railings, with a faint cool screen glow from the phone. May briefly pause near a window when birds sing outside.
+  - Nearly blind (**does not react to Malia's flashlight**); tracks echoes of doors, radios, and fast wheel turns (modern tech/buzzing timers/radios irritate and draw her; lured by kitchen timers, music boxes, or the rec room piano).
+  - **Creepy Smartphone AI Hook & Plot Objective:** Still keeps the phone she hated in her pocket/hand—as she stalks the dark halls, the cheerful, polite AI voice chimes normal phrases that sound deeply eerie out of context (e.g., *"I didn't quite catch that,"* *"Reminder: 3:00 PM"*). Because Malia's phone breaks, Danny isn't allowed one, and facility comms go dead, **Bea's phone is the only working phone to recover** (though there is no signal until they get outside).
+  - Distinct silhouette/movement: **torn vintage burgundy/plum or cream cardigan/blouse**, head tilted sharply to listen, poised as if leaning over piano keys, arthritic curled fingers twitching or softly tapping walls/railings, with a faint cool screen glow from the phone. May briefly pause near a window when birds sing outside.
 
 ### Ray Okafor — The Heavy (Resident) — *The Fighter*
 - **Archetype:** Tough, self-made resident (not a night orderly) facing **terminal cancer** with zero self-pity and no regrets. Called *The Fighter* for his quiet battle against cancer.
@@ -118,7 +118,8 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
   - Subtle real-world details only players in the know catch: a **comfort kit** box, a **POLST/DNR sheet** tucked inside a folder on his nightstand, or a small hospice card/magnet on his drawer.
 - **Pre-Outbreak Prologue Beat:** Understated, dry humor; refuses to be pitied; shows a quiet flash of respect for Malia (a rare nod, remembering something small she cares about) right before he takes one of the cupcakes.
 - **Infected Role, Medical Equipment & Silhouette:**
-  - Slow but imposing/armored; forces open lightly barricaded doors; holds the **master keycard** (dropped/tangled on his IV pole or cart during the outbreak chaos).
+  - Slow but imposing/armored; forces open lightly barricaded doors; holds the **master keycard** (dropped/tangled on his IV pole or cart during the outbreak chaos). Reacts to Malia's flashlight beam.
+  - **Visual Palette:** **Torn hospital/hospice teal or dark athletic sweats/jacket** keeping recognizable color rather than drab zombie grey.
   - **Medical Gear (Sad Alive → Terrifying Infected):**
     - **Rolling IV pole & infusion pump:** Quiet, sad fixture beside his chair when alive → towering, jagged metal silhouette slamming against doorframes, casters rattling down tile, pump letting out an erratic low-battery *beep... beep...* in the dark.
     - **Wheeled oxygen tank & nasal cannula:** Calm, faint *hiss* in the prologue → ragged, echoing *hiss... clank... scrape* down empty corridors when hunting.
@@ -134,8 +135,8 @@ Living reference for the cast of *Quiet Hours*: who they are, their backstories,
   - **In his lucid moments, he is genuinely nice.** When his memory falters, it's simply sad.
 - **Pre-Outbreak Prologue Beat:** One brief lucid flash where he's kind (maybe lighting up about hamburgers or asking warmly about Malia/his son), followed by a sad slip where Malia gently helps straighten his shirt or keep his meds from getting mixed up.
 - **Infected Role, Silhouette & Unique Gameplay Beat:**
-  - Sits motionless in dining chairs or beds until approached too closely (forces players to scan rooms carefully from doorways before rolling in).
-  - Distinct silhouette/movement: awkward crooked/misbuttoned clothes and mismatched slippers, slumped motionless staring at a **dead or static-glowing TV** (echoing his reruns), subtle idle **scratching** or slow rocking/twitching hand tell before lunging.
+  - Sits motionless in dining chairs or beds until approached too closely (forces players to scan rooms carefully from doorways before rolling in). Reacts to Malia's flashlight beam.
+  - Distinct silhouette/movement: **torn soft striped polo / knit sweater / warm flannel** (crooked/misbuttoned) and mismatched slippers, slumped motionless staring at a **dead or static-glowing TV** (echoing his reruns), subtle idle **scratching** or slow rocking/twitching hand tell before lunging.
   - **Alzheimer's Chase-Forget Beat:** Even as an infected resident, during a chase he can **actually forget about Malia and Daiki mid-pursuit**—stopping, blinking/drifting in confusion, and wandering back toward a chair or TV. Both unsettling and quietly heartbreaking.
 
 ---

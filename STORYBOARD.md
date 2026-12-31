@@ -48,6 +48,7 @@ flowchart LR
 ### Beat 1.4 — Outbreak Trigger ("Quiet Hours")
 - Dusk settles into quiet hours. A distant clatter and muted cough break the calm—no cheap jump scare.
 - Emergency lockdown shutters drop over the front doors; overhead lights cut to flickering backup fluorescents.
+- **Comms Cut:** Facility landlines and internet go dead. During the lockdown chaos, **Malia's phone breaks** (and Danny isn't allowed one). She pulls out her **compact flashlight**—useful in the dark wings, though infected residents (except nearly blind Bea) react to the beam.
 
 ---
 
@@ -93,8 +94,8 @@ flowchart LR
 - **Danny's Turn:** Directly contrasting Malia's *forced* crawl moments earlier, Danny *chooses* to crawl and squeeze through **overhead vents and a narrow service catwalk** to unlock the bypass/lift from the far side and save her.
 
 ### Beat 3.3 — Bea (The Listener — Rec Room & PT Wing)
-- Nearly blind, head tilted sharply to listen, curled arthritic fingers tapping walls and railings.
-- **Creepy Smartphone AI:** Faint cool screen glow leaks from her hand/pocket while her hated smartphone chimes cheerful, polite phrases out of context (*"I didn't quite catch that,"* *"Reminder: 3:00 PM"*).
+- Nearly blind (**ignores Malia's flashlight**), head tilted sharply to listen, curled arthritic fingers tapping walls and railings in her torn burgundy/plum or cream cardigan/blouse.
+- **Creepy Smartphone AI & Objective:** Faint cool screen glow leaks from her hand/pocket while her hated smartphone chimes cheerful, polite phrases out of context (*"I didn't quite catch that,"* *"Reminder: 3:00 PM"*). Because facility comms are dead, Malia's phone is broken, and Danny isn't allowed one, **Malia must recover Bea's phone** to call for help.
 - Tactical counters: lure her away with **kitchen timers, music boxes, or the rec room piano**. She briefly pauses near a window when birds sing outside.
 
 ### Beat 3.4 — Danny's Lost Glasses Sequence
@@ -104,6 +105,7 @@ flowchart LR
 
 ### Beat 3.5 — Reunion
 - Danny opens the bypass from the far side and reunites with Malia—visibly shaken, sniffling less, no longer hiding behind her. (Malia recovers/rejoins her tuned everyday chair before the final push, restoring that hard-won smoothness for the climax.)
+- **No Signal Inside:** With Bea's phone secured, Malia checks the screen—**zero bars inside the locked-down facility**. Calling for help means pushing through Act 4 and getting out the basement service exit to reach open air and signal.
 
 ---
 

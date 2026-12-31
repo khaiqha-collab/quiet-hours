@@ -82,6 +82,21 @@ An isolated, mid-sized assisted living facility is locked down after an infectio
 - **Persistent State:** Both characters' health/injury state, active inventory slots (2–4 tools), conserved 9mm ammo, unlocked doors/bypasses, collected key items, trapped or triggered resident states, and active sensory state.
 - **Anti-Softlock on Reload:** Reloading resets enemy patrol positions to safe routes away from the spawn point to avoid instant-grab loops, and preserves the Act 4 emergency ammo guarantee.
 
+## Art Direction & Visual Language
+- **Visual Style ($0 Budget Realism):** As grounded and realistic as possible with zero-cost tools/assets in Godot 4 Forward+. Relies on free CC0 PBR textures (e.g., ambientCG, Poly Haven), baked `LightmapGI` / `SDFGI`, `ACES` tonemapping, subtle volumetric fog, grime/decal layering, and lived-in facility clutter (handrails, baseboards, scuffs, notices, wet-floor signs) rather than paid custom sculpts.
+- **Lighting & Flashlight:** Malia carries a **compact tactical flashlight** for dark-wing readability (Memory Care, Basement) and catching wet-spill reflections, dust, and cover angles. **Infected residents react to the flashlight beam—except Bea (The Listener),** who is nearly blind and tracks sound/echoes instead.
+- **Distinct, Colored Infected (Not Drab Zombies):** Movement and audio cues signal *which* resident is nearby before a clean sightline. Residents keep their **normal, torn everyday clothes with readable pops of color**—making them feel painfully human and distinguishable even in low light or Danny's blur shader:
+  - **Walt (The Wanderer):** Faded postal-blue uniform shirt/cap + tan leather satchel.
+  - **Bea (The Listener):** Vintage burgundy/plum or cream cardigan/blouse + cool smartphone screen glow.
+  - **Ray (The Heavy):** Hospital/hospice teal or dark athletic sweats/jacket + towering IV pole & oxygen cart.
+  - **Gary (The Lurker):** Soft striped polo / knit sweater / warm flannel, crooked/misbuttoned + mismatched slippers.
+
+## Communications & Phone Plot Point
+- **Dead Facility Comms:** During the lockdown, facility landlines and internet go dead.
+- **No Working Personal Phones:** **Malia's phone breaks** during the Act 1 outbreak chaos, and **Danny isn't allowed a phone**.
+- **Objective — Recover Bea's Phone:** The only working phone in the building is **Bea's (The Listener's)** latest-gen smartphone, telegraphed in the dark by its faint screen glow and polite AI chimes.
+- **No Indoor Signal:** Even after recovering Bea's phone, there is **no cell signal inside the locked-down facility**—Malia and Danny still have to push through Act 4 and escape out the basement service exit to get signal and call for help.
+
 ## Planned Facility Layout (Interconnected Hub)
 1. **Central Nurse's Station & Lobby:** Safe-ish hub with sightlines down three wings and a dry-erase board listing resident names/rooms.
 2. **Dining Hall & Kitchen:** Loud tile floors, stainless steel distractions, improvised weapons, locked pantry vents.
