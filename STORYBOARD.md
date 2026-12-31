@@ -111,12 +111,12 @@ flowchart LR
 
 ### Beat 4.1 — Ray Okafor (The Heavy — Master Keycard Standoff)
 - Approaching Ray's wing / service corridor, players hear him before seeing him: the towering jagged **rolling IV pole** slamming doorframes, the erratic low-battery infusion pump *beep... beep...*, and the ragged echoing **oxygen cart** *hiss... clank... scrape*.
-- **Direct Standoff:** Ray forces open a lightly barricaded door. Malia uses cover plus scarce firearm rounds and improvised gear to stagger him while Danny ducks in to free the tangled **master keycard** from his IV pole/cart.
+- **Direct Standoff:** Ray forces open a lightly barricaded door. Malia uses cover plus a grounded **9mm sidearm** (scarce magazines saved from Acts 1–3, with emergency rounds in the arena to prevent soft-locks) and improvised gear to stagger him while Danny ducks in to free the tangled **master keycard** from his IV pole/cart. Locking the wheelchair brakes (`Space`) braces shots for steady aim; firing unbraked pushes the chair back and widens spread.
 - **Hospice Echo (Ray's Death):** Over the course of the fight, **Ray is killed**—letting him finally rest. The infusion pump's uneven *beep* falters out and the oxygen *hiss* fades, a quiet visual/audio nod to the hospice room he refused to let define him. (His secret wealth and will to Malia remain unspoken environmental hints only.)
 
 ### Beat 4.2 — Co-op Push-and-Reload Climax (Service Corridor & Lift)
 - Using Ray's master keycard to start the **service lift / exit corridor** triggers a final rolling gauntlet toward the exit.
-- **Two-Person CSAR Unit:** **Danny pushes Malia's wheelchair** around cover while **reloading ammo for her** as she aims, braces against recoil, and fires back down the corridor until the service exit door clears.
+- **Two-Person CSAR Unit:** **Danny pushes Malia's wheelchair** around cover while she aims, braces against recoil, and fires back down the corridor until the service exit door clears. The player **presses a button to call Danny for a reload**, managing timing and cover so he isn't exposed when handing over a fresh mag.
 
 ### Beat 4.3 — Escape & The 5th-Cupcake Twist
 - Malia and Danny stumble out through the service exit into cold dawn air—no sirens, no cavalry, just quiet exhaustion and survival.

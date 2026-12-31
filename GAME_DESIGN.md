@@ -45,6 +45,11 @@ An isolated, mid-sized assisted living facility is locked down after an infectio
 - **Non-Lethal Until the Finale:** None of the named residents can be killed until the final-phase gunfight with **The Heavy**.
 - **Combat to Escape:** Encounters with other residents allow defensive and tactical combat—staggering, shoving, breaking grabs, knocking back, or using improvised medical/facility tools—strictly to create openings to escape or trap them behind doors.
 - **Light Resource Conservation:** Weapons, improvised tools, and ammunition exist and reward conservation (ammo saved through the facility pays off in the finale), though resource management is a tension layer rather than the primary focus of the game.
+- **Finale Gunfight (vs. The Heavy):**
+  - *Realistic Firearm:* A single grounded **9mm semi-auto sidearm** with scarce magazines—fitting an assisted living facility and Malia's CSAR background (e.g., recovered from security lockup or her personal locked keepsake). No arbitrary heavy arsenal.
+  - *Wheelchair Recoil & Bracing:* Firing while **unbraked** nudges the chair slightly backward and widens aim; locking the brakes (`Space`) braces the shot for steady accuracy at the cost of mobility.
+  - *Active Partner Reload:* The player **presses a button** to call Danny for a reload while keeping him out of Ray's line of fire.
+  - *Anti-Softlock Ammo Economy:* Rounds conserved in Acts 1–3 give breathing room and extra stopping power in Act 4, while the finale arena still provides enough emergency rounds so players who spent ammo earlier are never soft-locked.
 
 ### Health & Injury System
 - **Health Pool & Injuries:** Both characters use a health and injury system rather than one-hit instant failure. Damage comes from grabs, strikes, or mistimed escapes; injuries affect pacing and tension (e.g., heavier breathing, stamina recovery penalty, or tinnitus flare-ups when badly hurt).
