@@ -51,9 +51,9 @@ An isolated, mid-sized assisted living facility is locked down after an infectio
 - **Asymmetric Durability:** **The Boy has significantly less health than The Veteran.** Protecting him is a constant tactical consideration—leaving him exposed or unguarded carries much higher risk than taking a glancing hit as the Veteran.
 - **Recovery:** Bandages and basic medical supplies found in nurse stations, cabinets, and carts patch injuries and restore health.
 
-### Inventory, Tools & Hearing Aid Maintenance
+### Inventory & Tools
 - **Small, Grounded Inventory:** A compact set of carry slots (2–4 active slots) keeps choices deliberate and avoids RPG clutter.
-- **Hearing Aid (Maintained Item):** The Veteran's hearing aid is an active piece of gear the player must maintain—managing battery life with sparse replacement batteries (and potentially knocking it loose/requiring readjustment after hard hits or grabs). Losing audio clarity pushes the player back onto visual cues until it is restored.
+- **Hearing Aid (Not a Maintenance Item):** The player does **not** have to maintain, manage batteries for, or worry about the Veteran's hearing aid during gameplay. Any tinnitus/hearing-aid shifts remain narrative or scripted sensory beats rather than upkeep mechanics.
 - **Distractions & Utility Tools:**
   - *Throwables / Lures:* Keys, kitchen timers, music boxes, and loose hardware to pull residents off patrol routes.
   - *Barricades & Locks:* Wheelchair footrest wedges and door latches to stall pursuers briefly.
